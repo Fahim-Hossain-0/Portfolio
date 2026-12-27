@@ -3,6 +3,7 @@ import CustomCursor from "@/components/CustomCursor";
 import ScrollyExperience from "@/components/ScrollyExperience";
 import Projects from "@/components/Projects";
 import Capabilities from "@/components/Capabilities";
+import FAQSection from "@/components/FAQSection";
 import ContactFooter from "@/components/ContactFooter";
 
 export default function Home() {
@@ -19,6 +20,9 @@ export default function Home() {
 
       {/* Craft, Disciplines & Stack Marquee */}
       <Capabilities />
+
+      {/* Frequently Asked Questions */}
+      <FAQSection />
 
       {/* Ambient Dark Contact CTA & Footer */}
       <ContactFooter />
