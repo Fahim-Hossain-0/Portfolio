@@ -71,39 +71,22 @@ function ProjectCard({
 
         {/* Top floating badges */}
         <div className="absolute inset-x-4 top-4 flex items-center justify-between">
-          <span className="rounded-full border border-white/15 bg-black/45 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-white/85 backdrop-blur-md">
+          {/* <span className="rounded-full border border-white/15 bg-black/45 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-white/85 backdrop-blur-md">
             {project.index} · {project.year}
-          </span>
+          </span> */}
           <span className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-black/45 text-white/85 backdrop-blur-md transition-all duration-300 group-hover:scale-105 group-hover:border-amberGlow/60 group-hover:bg-amberGlow/20 group-hover:text-white">
             <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </span>
         </div>
 
         {/* Bottom quick metric ribbon */}
-        <div className="absolute inset-x-4 bottom-4 flex items-center gap-2 opacity-90">
-          {project.metrics.slice(0, 2).map((m) => (
-            <div
-              key={m.label}
-              className="rounded-full border border-white/10 bg-black/55 px-3 py-1 backdrop-blur-md"
-            >
-              <span className="font-mono text-[10px] text-white/50">{m.label}: </span>
-              <span className="font-mono text-[10px] font-medium text-white/95">
-                {m.value}
-              </span>
-            </div>
-          ))}
-        </div>
+        
       </div>
 
       {/* Card Content */}
       <div className="relative flex flex-1 flex-col justify-between gap-5 px-3 pb-4 pt-6">
         <div>
-          <p
-            className="font-mono text-[10px] uppercase tracking-[0.24em]"
-            style={{ color: project.accent }}
-          >
-            {project.category}
-          </p>
+         
           <h3 className="mt-2 text-2xl font-medium tracking-[-0.025em] text-white transition-colors group-hover:text-white">
             {project.title}
           </h3>
@@ -180,21 +163,17 @@ export default function Projects() {
           className="mb-14 md:mb-20 flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
         >
           <div className="max-w-2xl">
-            <div className="mb-4 flex items-center gap-3">
-              <Sparkles className="h-3.5 w-3.5 text-amberGlow" />
-              <span className="font-mono text-[11px] uppercase tracking-[0.28em] text-white/55">
-                Selected Archive · 2025—2026
-              </span>
-            </div>
+             <Sparkles className="h-3.5 w-3.5 text-amberGlow" />
             <h2 className="text-[clamp(2.2rem,5vw,4.1rem)] font-medium tracking-[-0.04em] leading-[1.02] text-white">
               Featured <span className="text-editorial-gradient">Case Studies</span>
             </h2>
           </div>
 
           <p className="max-w-sm text-sm md:text-[15px] font-light leading-relaxed text-white/55">
-            Four crafted digital products uniting real-time rendering, tactile
-            motion systems, and high-craft frontend engineering.
-          </p>
+  A collection of thoughtfully built web applications, combining intuitive
+  user experiences, modern frontend technologies, and reliable full-stack
+  functionality.
+</p>
         </motion.div>
 
         {/* Glass-morphism 2-Column Case Study Grid */}
@@ -252,12 +231,12 @@ export default function Projects() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0b0d12] via-[#0b0d12]/25 to-transparent" />
                   <div className="absolute bottom-5 left-6 right-6">
-                    <span
+                    {/* <span
                       className="font-mono text-[11px] uppercase tracking-[0.26em]"
                       style={{ color: selected.accent }}
                     >
                       {selected.index} · {selected.category} · {selected.year}
-                    </span>
+                    </span> */}
                     <h3
                       id="case-study-title"
                       className="mt-1.5 text-3xl font-medium tracking-[-0.03em] text-white md:text-4xl"
@@ -273,7 +252,7 @@ export default function Projects() {
                   </p>
 
                   {/* Metrics Row */}
-                  <div className="grid grid-cols-3 gap-3 rounded-2xl border border-white/[0.07] bg-white/[0.025] p-4">
+                  {/* <div className="grid grid-cols-3 gap-3 rounded-2xl border border-white/[0.07] bg-white/[0.025] p-4">
                     {selected.metrics.map((metric) => (
                       <div key={metric.label} className="text-center">
                         <div className="text-lg md:text-2xl font-medium tracking-tight text-white">
@@ -284,7 +263,7 @@ export default function Projects() {
                         </div>
                       </div>
                     ))}
-                  </div>
+                  </div> */}
 
                   {/* Engineering Highlights */}
                   <div>
