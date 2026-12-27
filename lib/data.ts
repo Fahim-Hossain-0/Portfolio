@@ -143,31 +143,31 @@ export const PROJECTS: ProjectItem[] = [
 export const CAPABILITIES = [
   {
     number: "01",
-    title: "Creative Engineering",
+    title: "Frontend Development",
     description:
-      "Translating ambitious art direction into fluid, production-grade Next.js & TypeScript experiences tuned for 60–120fps.",
-    tags: ["Next.js", "TypeScript", "React"],
+      "Building responsive, user-friendly interfaces with clean layouts, reusable components, and smooth interactions that deliver consistent experiences across devices.",
+    tags: ["React", "Next.js", "Tailwind CSS"],
   },
   {
     number: "02",
-    title: "Scroll & Motion Choreography",
+    title: "Full-Stack Development",
     description:
-      "Cinematic frame scrubbing, inertial spring physics, and scroll-linked parallax built with Framer Motion and HTML5 Canvas.",
-    tags: ["Framer Motion", "Canvas 2D", "WebGL"],
+      "Developing complete web applications by connecting interactive frontend experiences with backend functionality, application logic, and database operations.",
+    tags: ["JavaScript", "Node.js", "Express.js"],
   },
   {
     number: "03",
-    title: "Design Systems & Craft",
+    title: "Backend & API Development",
     description:
-      "Dark-first UI libraries, tactile glass surfaces, micro-interaction tokens, and razor-sharp typographic hierarchies.",
-    tags: ["Tailwind CSS", "Figma", "Radix"],
+      "Creating RESTful APIs, implementing authentication flows, managing server-side logic, and building structured backend systems for web applications.",
+    tags: ["Node.js", "Express.js", "REST APIs"],
   },
   {
     number: "04",
-    title: "Performance Architecture",
+    title: "Database & Integrations",
     description:
-      "Obsessive attention to frame preloading, GPU-composited transforms, DPR canvas scaling, and Core Web Vitals.",
-    tags: ["Optimization", "Edge", "A11y"],
+      "Working with databases and third-party services to manage application data, support user workflows, and integrate functionality such as authentication and online payments.",
+    tags: ["MongoDB", "Firebase", "Stripe"],
   },
 ];
 

@@ -31,9 +31,10 @@ export default function Capabilities() {
             </h2>
           </div>
           <p className="max-w-sm text-sm font-light leading-relaxed text-white/55">
-            Partnering with founders, studios, and product teams to ship
-            unforgettable web experiences.
-          </p>
+  From frontend interfaces to backend systems, I build practical
+  web solutions focused on usability, functionality, and
+  maintainable code.
+</p>
         </motion.div>
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
