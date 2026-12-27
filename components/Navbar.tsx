@@ -8,7 +8,7 @@ import { PORTFOLIO } from "@/lib/data";
 const NAV_ITEMS = [
   { label: "Story", href: "#story" },
   { label: "Work", href: "#projects" },
-  { label: "Craft", href: "#capabilities" },
+  { label: "Work Flow", href: "#capabilities" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -31,13 +31,13 @@ export default function Navbar() {
     >
       <nav
         aria-label="Primary navigation"
-        className={`flex w-full max-w-6xl items-center justify-between rounded-full border px-4 py-2.5 transition-all duration-500 md:px-5 ${
+        className={`flex w-full max-w-6xl items-center justify-center rounded-full border px-4 py-2.5 transition-all duration-500 md:px-5 ${
           scrolled
             ? "border-white/12 bg-obsidian/70 shadow-[0_12px_40px_rgba(0,0,0,0.45)] backdrop-blur-xl"
             : "border-white/[0.06] bg-black/20 backdrop-blur-md"
         }`}
       >
-        <a
+        {/* <a
           href="#story"
           className="group flex items-center gap-2.5 text-sm font-medium tracking-tight text-white"
         >
@@ -47,7 +47,7 @@ export default function Navbar() {
           <span className="hidden sm:inline-block tracking-[-0.01em] text-white/90 group-hover:text-white transition-colors">
             {PORTFOLIO.name}
           </span>
-        </a>
+        </a> */}
 
         <ul className="hidden md:flex items-center gap-1">
           {NAV_ITEMS.map((item) => (
@@ -62,13 +62,13 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <a
+        {/* <a
           href="#contact"
           className="group inline-flex items-center gap-1.5 rounded-full border border-amberGlow/35 bg-amberGlow/10 px-3.5 py-1.5 text-xs font-medium text-[#ffdfc4] transition-all duration-300 hover:border-amberGlow/70 hover:bg-amberGlow/20"
         >
           <span>Let&apos;s Talk</span>
           <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-        </a>
+        </a> */}
       </nav>
     </motion.header>
   );

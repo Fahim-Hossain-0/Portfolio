@@ -18,14 +18,14 @@ export interface ProjectItem {
 export const PORTFOLIO = {
   monogram: "FH",
   name: "Fahim Hossain",
-  role: "Creative Developer",
+  role: "Full Stack Web developer",
   location: "Dhaka, Bangladesh — Working Worldwide",
   availability: "Available for select projects",
-  email: "hello@fahimhossain.dev",
+  email: "fahimhossain735@gmail.com",
   socials: [
-    { label: "GitHub", href: "https://github.com" },
+    { label: "GitHub", href: "https://github.com/Fahim-Hossain-0" },
     { label: "X / Twitter", href: "https://x.com" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/fahim-hossain0/" },
     { label: "Read.cv", href: "https://read.cv" },
   ],
   sequence: {
