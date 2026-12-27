@@ -33,9 +33,15 @@ body {
   min-height: 100vh;
 }
 
+/* Custom text selection */
 ::selection {
-  background-color: rgba(232, 146, 79, 0.3);
-  color: #fff8f0;
+  background-color: rgba(232, 146, 79, 0.75);
+  color: #ffffff;
+}
+
+::-moz-selection {
+  background-color: rgba(232, 146, 79, 0.75);
+  color: #ffffff;
 }
 
 /* Custom sleek dark scrollbar */
@@ -101,5 +107,12 @@ body {
   }
   .animate-marquee {
     animation: none;
+  }
+}
+
+/* Hide default mouse cursor on desktop devices */
+@media (hover: hover) and (pointer: fine) {
+  * {
+    cursor: none !important;
   }
 }
