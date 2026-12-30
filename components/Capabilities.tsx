@@ -11,7 +11,7 @@ export default function Capabilities() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-black/10 dark:via-white/10 to-transparent"
       />
 
       <div className="mx-auto max-w-6xl">
@@ -23,18 +23,18 @@ export default function Capabilities() {
           className="mb-14 flex flex-col gap-4 md:flex-row md:items-end md:justify-between"
         >
           <div>
-            <span className="font-mono text-[11px] uppercase tracking-[0.28em] text-amberGlow">
+            <span className="font-mono text-[11px] uppercase tracking-[0.28em] text-amberGlow font-medium">
               Disciplines
             </span>
-            <h2 className="mt-3 text-[clamp(2rem,4.5vw,3.4rem)] font-medium tracking-[-0.035em] leading-[1.06] text-white">
+            <h2 className="mt-3 text-[clamp(2rem,4.5vw,3.4rem)] font-medium tracking-[-0.035em] leading-[1.06] text-foreground">
               Where craft meets <span className="text-editorial-gradient">precision.</span>
             </h2>
           </div>
-          <p className="max-w-sm text-sm font-light leading-relaxed text-white/55">
-  From frontend interfaces to backend systems, I build practical
-  web solutions focused on usability, functionality, and
-  maintainable code.
-</p>
+          <p className="max-w-sm text-sm font-light leading-relaxed text-secondary dark:text-white/55">
+            From frontend interfaces to backend systems, I build practical
+            web solutions focused on usability, functionality, and
+            maintainable code.
+          </p>
         </motion.div>
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
@@ -49,27 +49,27 @@ export default function Capabilities() {
                 delay: idx * 0.08,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="group glass-surface relative flex flex-col justify-between rounded-[22px] p-6 transition-all duration-500 hover:border-white/15"
+              className="group glass-surface relative flex flex-col justify-between rounded-[22px] p-6 transition-all duration-500 hover:border-amberGlow/40 dark:hover:border-white/15"
             >
               <div>
                 <div className="mb-6 flex items-center justify-between">
-                  <span className="font-mono text-xs text-white/35 transition-colors group-hover:text-amberGlow">
+                  <span className="font-mono text-xs text-muted-foreground transition-colors group-hover:text-amberGlow">
                     {item.number}
                   </span>
-                  <span className="h-1.5 w-1.5 rounded-full bg-white/15 transition-colors group-hover:bg-amberGlow" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-black/20 dark:bg-white/15 transition-colors group-hover:bg-amberGlow" />
                 </div>
-                <h3 className="text-lg font-medium tracking-[-0.02em] text-white">
+                <h3 className="text-lg font-medium tracking-[-0.02em] text-foreground">
                   {item.title}
                 </h3>
-                <p className="mt-3 text-sm font-light leading-relaxed text-white/55">
+                <p className="mt-3 text-sm font-light leading-relaxed text-secondary dark:text-white/55">
                   {item.description}
                 </p>
               </div>
-              <div className="mt-6 flex flex-wrap gap-1.5 border-t border-white/[0.06] pt-4">
+              <div className="mt-6 flex flex-wrap gap-1.5 border-t border-black/10 dark:border-white/[0.06] pt-4">
                 {item.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/40"
+                    className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground"
                   >
                     {tag}
                   </span>
@@ -81,7 +81,7 @@ export default function Capabilities() {
       </div>
 
       {/* Subtle endless discipline ticker */}
-      <div className="relative mt-24 border-y border-white/[0.06] py-5 overflow-hidden">
+      <div className="relative mt-24 border-y border-black/10 dark:border-white/[0.06] py-5 overflow-hidden">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-obsidian to-transparent"
@@ -93,7 +93,7 @@ export default function Capabilities() {
         <div className="flex w-max animate-marquee items-center gap-10 whitespace-nowrap">
           {[...TECH_STACK, ...TECH_STACK].map((tech, idx) => (
             <div key={`${tech}-${idx}`} className="flex items-center gap-10">
-              <span className="font-mono text-xs uppercase tracking-[0.26em] text-white/35">
+              <span className="font-mono text-xs uppercase tracking-[0.26em] text-secondary dark:text-white/35 font-medium">
                 {tech}
               </span>
               <span className="h-1 w-1 rounded-full bg-amberGlow/50" />

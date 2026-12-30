@@ -34,7 +34,7 @@ export function FaqAccordion({
   return (
     <div className={cn("p-4", className)}>
       {timestamp && (
-        <div className="mb-6 font-mono text-xs uppercase tracking-[0.2em] text-white/50">
+        <div className="mb-6 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
           {timestamp}
         </div>
       )}
@@ -60,8 +60,8 @@ export function FaqAccordion({
                     className={cn(
                       "relative flex items-center space-x-2 rounded-2xl p-3.5 md:p-4 transition-all duration-300 border",
                       isOpen
-                        ? "bg-amberGlow/15 border-amberGlow/40 text-white"
-                        : "bg-white/[0.03] border-white/[0.08] hover:bg-white/[0.06] hover:border-white/[0.15] text-white/90",
+                        ? "bg-amberGlow/15 border-amberGlow/40 text-foreground"
+                        : "bg-black/[0.02] dark:bg-white/[0.03] border-black/10 dark:border-white/[0.08] hover:bg-black/[0.05] dark:hover:bg-white/[0.06] hover:border-black/20 dark:hover:border-white/[0.15] text-foreground/90",
                       questionClassName
                     )}
                   >
@@ -81,7 +81,7 @@ export function FaqAccordion({
                         {item.icon}
                       </span>
                     )}
-                    <span className="font-medium text-base md:text-lg tracking-tight">
+                    <span className="font-medium text-base md:text-lg tracking-tight text-foreground">
                       {item.question}
                     </span>
                   </div>
@@ -90,8 +90,8 @@ export function FaqAccordion({
                     className={cn(
                       "flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-all duration-300",
                       isOpen
-                        ? "border-amberGlow/50 bg-amberGlow/20 text-white"
-                        : "border-white/10 bg-white/5 text-white/60 group-hover:border-white/20 group-hover:text-white"
+                        ? "border-amberGlow/50 bg-amberGlow/20 text-amberGlow dark:text-white"
+                        : "border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 text-muted-foreground group-hover:border-black/20 dark:group-hover:border-white/20 group-hover:text-foreground"
                     )}
                   >
                     {isOpen ? (
@@ -116,7 +116,7 @@ export function FaqAccordion({
                   <div className="mt-3 ml-2 md:ml-4">
                     <div
                       className={cn(
-                        "relative max-w-2xl rounded-2xl border border-white/10 bg-[#12151c] px-5 py-4 text-sm md:text-base font-light leading-relaxed text-white/80 shadow-xl backdrop-blur-md",
+                        "relative max-w-2xl rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#12151c] px-5 py-4 text-sm md:text-base font-light leading-relaxed text-foreground/85 shadow-xl backdrop-blur-md",
                         answerClassName
                       )}
                     >

@@ -3,12 +3,35 @@
 @tailwind utilities;
 
 :root {
+  --bg-obsidian: #f7f8fa;
+  --bg-charcoal: #eef0f4;
+  --bg-surface: #ffffff;
+  --bg-card: rgba(20, 30, 45, 0.03);
+  --border-hairline: rgba(20, 30, 45, 0.12);
+  --text-primary: #17191f;
+  --text-secondary: #515b68;
+  --text-muted: #687383;
+  --accent-amber: #c77936;
+  --accent-slate: #477c9d;
+  --editorial-gradient-from: #17191f;
+  --editorial-gradient-mid: #b96d32;
+  --editorial-gradient-to: #477c9d;
+}
+
+.dark {
   --bg-obsidian: #07080b;
   --bg-charcoal: #0c0e13;
+  --bg-surface: #12151c;
   --bg-card: rgba(255, 255, 255, 0.025);
   --border-hairline: rgba(255, 255, 255, 0.08);
+  --text-primary: #f4f4f6;
+  --text-secondary: rgba(255, 255, 255, 0.75);
+  --text-muted: rgba(255, 255, 255, 0.55);
   --accent-amber: #e8924f;
   --accent-slate: #5a94b8;
+  --editorial-gradient-from: #ffffff;
+  --editorial-gradient-mid: #f1e3d3;
+  --editorial-gradient-to: #8ec2e2;
 }
 
 * {
@@ -19,7 +42,7 @@
 
 html {
   background-color: var(--bg-obsidian);
-  color: #f4f4f6;
+  color: var(--text-primary);
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -28,38 +51,38 @@ html {
 
 body {
   background-color: var(--bg-obsidian);
-  color: #f4f4f6;
+  color: var(--text-primary);
   overflow-x: clip;
   min-height: 100vh;
 }
 
 /* Custom text selection */
 ::selection {
-  background-color: rgba(232, 146, 79, 0.75);
+  background-color: var(--accent-amber);
   color: #ffffff;
 }
 
 ::-moz-selection {
-  background-color: rgba(232, 146, 79, 0.75);
+  background-color: var(--accent-amber);
   color: #ffffff;
 }
 
-/* Custom sleek dark scrollbar */
+/* Custom sleek scrollbar */
 ::-webkit-scrollbar {
   width: 5px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #07080b;
+  background: var(--bg-obsidian);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.14);
+  background: var(--border-hairline);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(232, 146, 79, 0.45);
+  background: var(--accent-amber);
 }
 
 /* Subtle architectural film grain texture using inline SVG turbulence */
@@ -71,7 +94,7 @@ body {
 
 /* Text gradient helper matching the amber/slate studio lighting */
 .text-editorial-gradient {
-  background: linear-gradient(120deg, #ffffff 0%, #f1e3d3 45%, #8ec2e2 100%);
+  background: linear-gradient(120deg, var(--editorial-gradient-from) 0%, var(--editorial-gradient-mid) 45%, var(--editorial-gradient-to) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -80,12 +103,17 @@ body {
 .glass-surface {
   background: linear-gradient(
     145deg,
-    rgba(255, 255, 255, 0.045) 0%,
-    rgba(255, 255, 255, 0.015) 100%
+    var(--bg-surface) 0%,
+    var(--bg-card) 100%
   );
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-hairline);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.dark .glass-surface {
+  box-shadow: none;
 }
 
 @keyframes marquee {

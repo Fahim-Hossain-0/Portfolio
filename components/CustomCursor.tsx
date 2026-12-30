@@ -54,12 +54,12 @@ export default function CustomCursor() {
 
     mediaQuery.addEventListener("change", updatePointer);
 
-    const handleMove = (e) => {
+    const handleMove = (e: MouseEvent) => {
       mouseX.set(e.clientX);
       mouseY.set(e.clientY);
       setVisible(true);
 
-      const target = e.target;
+      const target = e.target as HTMLElement;
 
       const isInteractive = Boolean(
         target?.closest(

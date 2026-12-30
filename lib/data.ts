@@ -47,7 +47,7 @@ export const PROJECTS: ProjectItem[] = [
     tagline: "A browser-native spatial canvas engineered for 120fps glass physics and zero-latency gesturing.",
     description:
       "Designed and engineered a spatial operating interface for next-generation creative teams. Combining custom GLSL glass refraction shaders with deterministic Framer Motion spring choreography, Aether turns complex node workflows into calm, tactile depth.",
-    image: "/images/project-aether.jpg",
+    image: "/images/ahspdl.jpg",
     accent: "#e8924f",
     accentSoft: "rgba(232, 146, 79, 0.16)",
     metrics: [
@@ -61,7 +61,7 @@ export const PROJECTS: ProjectItem[] = [
       "Zero-re-render pointer physics loop driven via MotionValues and requestAnimationFrame.",
       "Accessible keyboard spatial navigation with automatic reduced-motion fallback.",
     ],
-    liveUrl: "#contact",
+    liveUrl: "https://ahspdl.com",
   },
   {
     id: "obsidian-audio",

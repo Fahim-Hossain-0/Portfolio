@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
+  darkMode: "class",
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -9,11 +10,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        obsidian: "#07080b",
-        charcoal: "#0c0e13",
-        surface: "#12151c",
-        amberGlow: "#e8924f",
-        slateGlow: "#4d86ab",
+        obsidian: "var(--bg-obsidian)",
+        charcoal: "var(--bg-charcoal)",
+        surface: "var(--bg-surface)",
+        amberGlow: "var(--accent-amber)",
+        slateGlow: "var(--accent-slate)",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "-apple-system", "sans-serif"],
