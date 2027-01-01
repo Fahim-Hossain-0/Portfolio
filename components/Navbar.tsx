@@ -53,12 +53,10 @@ export default function Navbar() {
           href="#story"
           className="group flex items-center gap-2.5 text-sm font-medium tracking-tight text-foreground"
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded-full border border-amberGlow/30 bg-amberGlow/10 font-mono text-[11px] font-medium text-amberGlow transition-colors group-hover:border-amberGlow/60 group-hover:bg-amberGlow/20">
+          <span className="flex h-7 w-7 items-center justify-center bg-amberGlow/10 font-mono text-[11px] font-medium text-amberGlow transition-colors group-hover:border-amberGlow/60 group-hover:bg-amberGlow/20">
             {PORTFOLIO.monogram}
           </span>
-          <span className="hidden sm:inline-block tracking-[-0.01em] text-foreground/90 group-hover:text-foreground transition-colors">
-            {PORTFOLIO.name}
-          </span>
+          
         </a>
 
         <div className="hidden md:flex items-center">
@@ -74,12 +72,7 @@ export default function Navbar() {
             {isDark ? <Sun className="h-4 w-4 text-amberGlow" /> : <Moon className="h-4 w-4 text-amberGlow" />}
           </button>
 
-          <a
-            href="#contact"
-            className="group inline-flex items-center gap-1.5 rounded-full border border-amberGlow/40 bg-amberGlow/15 px-3.5 py-1.5 text-xs font-medium text-foreground dark:text-[#ffdfc4] transition-all duration-300 hover:border-amberGlow/80 hover:bg-amberGlow/25"
-          >
-            <span>Let&apos;s Talk</span>
-          </a>
+         
         </div>
       </nav>
     </motion.header>

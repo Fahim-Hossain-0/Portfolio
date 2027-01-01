@@ -2,8 +2,8 @@ export interface ProjectItem {
   id: string;
   index: string;
   title: string;
-  category: string;
-  year: string;
+ 
+ 
   tagline: string;
   description: string;
   image: string;
@@ -38,106 +38,162 @@ export const PORTFOLIO = {
 } as const;
 
 export const PROJECTS: ProjectItem[] = [
+ {
+  id: "ahs-properties",
+  index: "01",
+  title: "AHS Properties & Development",
+
+  tagline:
+    "A premium real estate platform showcasing residential and commercial developments in Bangladesh.",
+
+  description:
+    "Developed a modern, responsive real estate website for AHS Properties & Development Ltd. The platform presents property listings, development projects, company credentials, and real estate services through a clean and professional digital experience. Designed to help homebuyers, landowners, and investors explore properties and connect with the company.",
+
+  image: "/images/ahspdl.jpg",
+
+  accent: "#e8924f",
+  accentSoft: "rgba(232, 146, 79, 0.16)",
+
+  metrics: [
+    { label: "Project Type", value: "Client Website" },
+    { label: "Industry", value: "Real Estate" },
+    { label: "Platform", value: "Web" },
+  ],
+
+  stack: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+  ],
+
+  highlights: [
+    "Responsive real estate website with a premium, modern visual design.",
+    "Property project showcase with development details and project progress.",
+    "Dedicated sections for landowners, company credentials, and real estate services.",
+    "Customer enquiry and contact experience.",
+    "SEO-friendly structure with responsive layouts across devices.",
+  ],
+
+  liveUrl: "https://ahspdl.com",
+},
   {
-    id: "aether-spatial",
-    index: "01",
-    title: "Aether Spatial OS",
-    category: "Spatial UI · WebGL",
-    year: "2026",
-    tagline: "A browser-native spatial canvas engineered for 120fps glass physics and zero-latency gesturing.",
-    description:
-      "Designed and engineered a spatial operating interface for next-generation creative teams. Combining custom GLSL glass refraction shaders with deterministic Framer Motion spring choreography, Aether turns complex node workflows into calm, tactile depth.",
-    image: "/images/ahspdl.jpg",
-    accent: "#e8924f",
-    accentSoft: "rgba(232, 146, 79, 0.16)",
-    metrics: [
-      { label: "Frame Rate", value: "120 fps" },
-      { label: "Bundle Core", value: "38 kB" },
-      { label: "Interaction Latency", value: "< 8 ms" },
-    ],
-    stack: ["Next.js 14", "TypeScript", "Three.js", "GLSL", "Framer Motion"],
-    highlights: [
-      "Custom instanced frosted-glass shader pipeline with real-time chromatic edge tinting.",
-      "Zero-re-render pointer physics loop driven via MotionValues and requestAnimationFrame.",
-      "Accessible keyboard spatial navigation with automatic reduced-motion fallback.",
-    ],
-    liveUrl: "https://ahspdl.com",
-  },
-  {
-    id: "obsidian-audio",
-    index: "02",
-    title: "Obsidian Audio Engine",
-    category: "Interactive Audio · Canvas",
-    year: "2026",
-    tagline: "Real-time acoustic topography and tactile modular synthesis running directly in the browser.",
-    description:
-      "An audiovisual instrument crafted for sound designers and electronic composers. Real-time FFT frequency bins sculpt thousands of metallic ribbon harmonics inside an HTML5 Canvas / WebGL hybrid renderer synchronized tightly to Web Audio worklets.",
-    image: "/images/project-obsidian.jpg",
-    accent: "#d9823f",
-    accentSoft: "rgba(217, 130, 63, 0.16)",
-    metrics: [
-      { label: "Audio Latency", value: "4.2 ms" },
-      { label: "Ribbon Vertices", value: "64k" },
-      { label: "Community Patches", value: "1.8k+" },
-    ],
-    stack: ["Web Audio API", "HTML5 Canvas", "React", "Rust / WASM", "Tailwind"],
-    highlights: [
-      "Off-main-thread DSP processing using AudioWorklet and compiled Rust oscillators.",
-      "Smooth copper-and-obsidian waveform interpolation scaled dynamically for DPR screens.",
-      "Preset sharing encoded directly into compact URL hashes with zero backend state.",
-    ],
-    liveUrl: "#contact",
-  },
-  {
-    id: "chronos-web",
-    index: "03",
-    title: "Chronos Architectural Web",
-    category: "Scrollytelling · Editorial",
-    year: "2025",
-    tagline: "A museum-grade digital monograph blending brutalist monoliths with fluid scroll choreography.",
-    description:
-      "Created for a Zurich architectural collective celebrating concrete, smoked glass, and natural shadow. Every chapter unfolds through pinned scroll sequences, calibrated typographic pacing, and subtle atmospheric light shifts that echo physical gallery spaces.",
-    image: "/images/project-chronos.jpg",
-    accent: "#5a94b8",
-    accentSoft: "rgba(90, 148, 184, 0.16)",
-    metrics: [
-      { label: "Avg. Session", value: "4m 18s" },
-      { label: "Lighthouse Perf", value: "99 / 100" },
-      { label: "Recognition", value: "SOTD" },
-    ],
-    stack: ["Next.js", "Framer Motion", "TypeScript", "GSAP Scroll", "Edge CDN"],
-    highlights: [
-      "Progressive WebP frame preloading guaranteeing zero flicker across desktop and mobile.",
-      "Fluid editorial typography scale with calibrated optical letter-spacing.",
-      "Sub-second Largest Contentful Paint using prioritized hero sequence decoding.",
-    ],
-    liveUrl: "#contact",
-  },
-  {
-    id: "kinetix-system",
-    index: "04",
-    title: "Kinetix Design System",
-    category: "Design Engineering · Tokens",
-    year: "2025",
-    tagline: "A dark-first motion and component architecture powering 14 flagship product surfaces.",
-    description:
-      "Engineered a complete multi-brand design system centered on motion primitives rather than static CSS transitions. From spring-damped drawers and magnetic buttons to hairline glass surfaces, Kinetix aligns design craft and production engineering in one source of truth.",
-    image: "/images/project-kinetix.jpg",
-    accent: "#6ea5c7",
-    accentSoft: "rgba(110, 165, 199, 0.16)",
-    metrics: [
-      { label: "Components", value: "68" },
-      { label: "Ship Velocity", value: "2.4×" },
-      { label: "WCAG Audit", value: "AA+" },
-    ],
-    stack: ["TypeScript", "React 18", "Tailwind CSS", "Radix UI", "Storybook"],
-    highlights: [
-      "Unified motion token architecture with calibrated spring mass, stiffness, and damping.",
-      "Automated visual regression snapshots across dark obsidian and high-contrast themes.",
-      "Tree-shakeable ESM exports with full keyboard focus rings and ARIA semantics.",
-    ],
-    liveUrl: "#contact",
-  },
+  id: "edumanage",
+  index: "02",
+  title: "EduManage",
+  
+  
+
+  tagline:
+    "A full-stack learning management platform connecting students, teachers, and administrators.",
+
+  description:
+    "Developed a MERN stack-based educational platform designed to simplify online class management. EduManage enables students to explore and enroll in courses, teachers to publish classes and manage assignments, and administrators to oversee users, teacher applications, and course approvals. The platform integrates role-based dashboards, secure authentication, payment processing, and assignment management into a responsive web application.",
+
+  image: "/images/edumanage.jpg",
+
+  accent: "#d9823f",
+  accentSoft: "rgba(217, 130, 63, 0.16)",
+
+  metrics: [
+    { label: "User Roles", value: "3" },
+    { label: "Dashboard Types", value: "3" },
+    { label: "Authentication", value: "JWT + Firebase" },
+  ],
+
+  stack: [
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Firebase",
+    "TanStack Query",
+    "Tailwind CSS",
+  ],
+
+  highlights: [
+    "Role-based dashboards for students, teachers, and administrators.",
+    "Course publishing, admin approval, and student enrollment management.",
+    "Payment integration with transaction and enrollment tracking.",
+    "Assignment creation, submission, and class progress monitoring.",
+    "Secure authentication with protected routes and Google sign-in.",
+    "Teacher application review and user role management.",
+    "Responsive layouts with server-side search and pagination.",
+  ],
+
+  liveUrl: "#contact",
+},
+  // {
+  //   id: "chronos-web",
+  //   index: "03",
+  //   title: "Chronos Architectural Web",
+  //   category: "Scrollytelling · Editorial",
+  //   year: "2025",
+  //   tagline: "A museum-grade digital monograph blending brutalist monoliths with fluid scroll choreography.",
+  //   description:
+  //     "Created for a Zurich architectural collective celebrating concrete, smoked glass, and natural shadow. Every chapter unfolds through pinned scroll sequences, calibrated typographic pacing, and subtle atmospheric light shifts that echo physical gallery spaces.",
+  //   image: "/images/project-chronos.jpg",
+  //   accent: "#5a94b8",
+  //   accentSoft: "rgba(90, 148, 184, 0.16)",
+  //   metrics: [
+  //     { label: "Avg. Session", value: "4m 18s" },
+  //     { label: "Lighthouse Perf", value: "99 / 100" },
+  //     { label: "Recognition", value: "SOTD" },
+  //   ],
+  //   stack: ["Next.js", "Framer Motion", "TypeScript", "GSAP Scroll", "Edge CDN"],
+  //   highlights: [
+  //     "Progressive WebP frame preloading guaranteeing zero flicker across desktop and mobile.",
+  //     "Fluid editorial typography scale with calibrated optical letter-spacing.",
+  //     "Sub-second Largest Contentful Paint using prioritized hero sequence decoding.",
+  //   ],
+  //   liveUrl: "#contact",
+  // },
+{
+  id: "blood-hub",
+  index: "03",
+  title: "Blood Hub",
+  category: "Healthcare · Full Stack Web App",
+  year: "2026",
+
+  tagline:
+    "A blood donation platform connecting donors, recipients, and administrators.",
+
+  description:
+    "Developed a full-stack blood donation management platform designed to simplify the process of finding blood donors and managing donation requests. Blood Hub provides role-based dashboards, secure authentication, donation request management, and funding support through Stripe. The platform enables users to connect, manage requests, and support blood donation activities through a responsive web experience.",
+
+  image: "/images/blood-donetion.jpg",
+
+  accent: "#e05252",
+  accentSoft: "rgba(224, 82, 82, 0.16)",
+
+  metrics: [
+    { label: "User Roles", value: "3" },
+    { label: "Authentication", value: "Firebase" },
+    { label: "Payment Gateway", value: "Stripe" },
+  ],
+
+  stack: [
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Firebase",
+    "Stripe",
+    "Tailwind CSS",
+    "DaisyUI",
+  ],
+
+  highlights: [
+    "Role-based dashboards for users, volunteers, and administrators.",
+    "Blood donation request creation and management.",
+    "Secure user registration and authentication with Firebase.",
+    "Stripe-powered funding and payment integration.",
+    "Administrative controls for user management and account blocking.",
+    "Responsive interface optimized for mobile, tablet, and desktop.",
+  ],
+
+  liveUrl: "#contact",
+},
 ];
 
 export const CAPABILITIES = [

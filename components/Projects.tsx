@@ -10,12 +10,7 @@ function ProjectSkeleton({ project }: { project: ProjectItem }) {
   return (
     <div className="flex flex-col gap-6 text-foreground">
       <div className="space-y-3">
-        <span
-          className="font-mono text-[11px] uppercase tracking-[0.24em] font-medium"
-          style={{ color: project.accent }}
-        >
-          {project.index} · {project.category} · {project.year}
-        </span>
+        
         <h3 className="font-medium md:text-4xl text-2xl tracking-tight text-foreground">
           {project.title}
         </h3>
