@@ -11,7 +11,7 @@ import {
   TooltipProvider,
   TooltipTrigger,
 } from "@/components/ui/tooltip"
-import { Github, Linkedin, Mail, MapPin, Moon, Send, Sun, Twitter, ArrowUpRight } from "lucide-react"
+import { Github, Linkedin, Mail, MapPin, Moon, Send, Sun, MessageCircle, Facebook, Instagram, ArrowUpRight } from "lucide-react"
 import { PORTFOLIO } from "@/lib/data"
 
 function Footerdemo() {
@@ -90,7 +90,7 @@ function Footerdemo() {
 
           <div className="relative">
             <h3 className="mb-4 text-lg font-medium text-white tracking-tight">Follow Us</h3>
-            <div className="mb-6 flex space-x-3">
+            <div className="mb-6 flex flex-wrap gap-2">
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
@@ -111,13 +111,13 @@ function Footerdemo() {
                   <TooltipTrigger asChild>
                     <a href={PORTFOLIO.socials[1].href} target="_blank" rel="noopener noreferrer">
                       <Button variant="outline" size="icon" className="rounded-full border-white/15 bg-white/[0.03] text-white hover:bg-white/10 hover:text-white">
-                        <Twitter className="h-4 w-4" />
-                        <span className="sr-only">Twitter</span>
+                        <MessageCircle className="h-4 w-4" />
+                        <span className="sr-only">WhatsApp</span>
                       </Button>
                     </a>
                   </TooltipTrigger>
                   <TooltipContent>
-                    <p>Follow on X / Twitter</p>
+                    <p>Chat on WhatsApp</p>
                   </TooltipContent>
                 </Tooltip>
               </TooltipProvider>
@@ -125,6 +125,36 @@ function Footerdemo() {
                 <Tooltip>
                   <TooltipTrigger asChild>
                     <a href={PORTFOLIO.socials[2].href} target="_blank" rel="noopener noreferrer">
+                      <Button variant="outline" size="icon" className="rounded-full border-white/15 bg-white/[0.03] text-white hover:bg-white/10 hover:text-white">
+                        <Facebook className="h-4 w-4" />
+                        <span className="sr-only">Facebook</span>
+                      </Button>
+                    </a>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    <p>Connect on Facebook</p>
+                  </TooltipContent>
+                </Tooltip>
+              </TooltipProvider>
+              <TooltipProvider>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <a href={PORTFOLIO.socials[3].href} target="_blank" rel="noopener noreferrer">
+                      <Button variant="outline" size="icon" className="rounded-full border-white/15 bg-white/[0.03] text-white hover:bg-white/10 hover:text-white">
+                        <Instagram className="h-4 w-4" />
+                        <span className="sr-only">Instagram</span>
+                      </Button>
+                    </a>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    <p>Follow on Instagram</p>
+                  </TooltipContent>
+                </Tooltip>
+              </TooltipProvider>
+              <TooltipProvider>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <a href={PORTFOLIO.socials[4].href} target="_blank" rel="noopener noreferrer">
                       <Button variant="outline" size="icon" className="rounded-full border-white/15 bg-white/[0.03] text-white hover:bg-white/10 hover:text-white">
                         <Linkedin className="h-4 w-4" />
                         <span className="sr-only">LinkedIn</span>

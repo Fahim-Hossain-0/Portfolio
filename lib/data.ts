@@ -24,7 +24,9 @@ export const PORTFOLIO = {
   email: "fahimhossain735@gmail.com",
   socials: [
     { label: "GitHub", href: "https://github.com/Fahim-Hossain-0" },
-    { label: "X / Twitter", href: "https://x.com" },
+    { label: "WhatsApp", href: "https://wa.me/8801886651908" },
+    { label: "Facebook", href: "https://www.facebook.com/FahimHossain654" },
+    { label: "Instagram", href: "https://www.instagram.com/authenticfahimhossain/" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/fahim-hossain0/" },
     { label: "Read.cv", href: "https://read.cv" },
   ],
