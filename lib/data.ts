@@ -152,9 +152,6 @@ export const PROJECTS: ProjectItem[] = [
   id: "blood-hub",
   index: "03",
   title: "Blood Hub",
-  category: "Healthcare · Full Stack Web App",
-  year: "2026",
-
   tagline:
     "A blood donation platform connecting donors, recipients, and administrators.",
 
